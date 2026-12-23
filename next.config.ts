@@ -1,6 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  output: "export",
+  trailingSlash: true,
   /* config options here */
   reactCompiler: true,
   turbopack: {
@@ -11,7 +13,6 @@ const nextConfig: NextConfig = {
       },
     },
   },
-  output: "export",
 };
 
 export default nextConfig;
